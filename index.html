@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ 
+     <!-- Ionicons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="icon" href="data:,">
+
+    <!-- Changer l'icon du navigateur -->
+     <link rel="icon" type="image/png" href="images/logo_icon.png">
+
+    <title>AutoRents</title>
+    <!-- CSS File -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>  
+    
+<!-- Barre de navigation -->
+<nav>
+  <div class="nav-container">
+    <span class="logo">AutoRents</span>
+    <button class="menu-toggle" id="menu-toggle">
+      <ion-icon name="menu"></ion-icon>
+    </button>
+    <ul class="navbar" id="navbar">
+      <li><a href="#">Accueil</a></li>
+
+      <li class="dropdown">
+        <a href="#about">À propos <ion-icon name="caret-down-outline" class="fleche-icon"></ion-icon></a>
+        <ul class="dropdown-menu">
+          <li><a href="#about">Qui sommes-nous ?</a></li>
+          <li><a href="#why-choose">Pourquoi nous choisir ?</a></li>
+          <li><a href="#avis">Avis clients</a></li>
+          <li><a href="#questions">Questions fréquentes</a></li>
+        </ul>
+      </li>
+
+      <li><a href="#vehicules">Véhicules</a></li>
+
+      <li class="dropdown">
+        <a href="#how-it-works">Réservation <ion-icon name="caret-down-outline" class="fleche-icon"></ion-icon></a>
+        <ul class="dropdown-menu">
+          <li><a href="#how-it-works">Comment ça marche ?</a></li>
+        </ul>
+      </li>
+
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- Section Hero -->
+<section id="hero">
+  <div class="hero-container">
+
+  <div class="hero-gauche">
+    <h1>Votre voiture, votre liberté</h1>
+    <p>Choisissez, réservez et récupérez votre véhicule en toute simplicité. Profitez de prix compétitifs et d’un service rapide pour un trajet sans stress.</p>
+    <a href="#how-it-works"><button class="btn_cta1">Réserver maintenant</button></a>
+    <a href="#vehicules"><button class="btn_cta2">Voir nos véhicules<ion-icon name="chevron-forward-outline" class="icon2"></ion-icon></button></a>
+    
+  </div>
+
+  <div class="hero-droite">
+    <img src="images/photo_section_hero.png" alt="Red Mercedes Car">
+  </div>
+
+  </div>
+</section>
+
+
+<!-- Section A propos -->
+<section id="about">
+  <h2>Qui sommes-nous</h2>
+  <div class="about-container">
+
+    <div class="about-left">
+      <img src="images/photo_propos2.png" alt="Image a propos (voitures)">
+    </div>
+
+    <div class="about-right">
+      <p>Chez <strong class="name_propos">AutoRents</strong>, nous croyons que louer une voiture doit être simple et agréable. 
+        Nous proposons une large gamme de véhicules fiables et modernes pour tous vos besoins : 
+        voyages, affaires ou loisirs. Notre mission est de vous offrir une expérience de location 
+        rapide, transparente et au meilleur prix</p>
+      <br>
+      <p>Nous travaillons chaque jour pour vous garantir un service de qualité et une assistance à chaque étape de votre réservation</p>
+    </div>
+
+  </div>
+</section>
+
+ <!-- Section pourquoi nous choisir -->
+<section id="why-choose">
+  <h2>Pourquoi nous-choisir</h2>
+    <div class="choose-container">
+
+      <div class="reason">
+        <img src="images/price_icon.png" alt="Icon Prix">
+        <h3>Tarifs clairs et abordables</h3>
+        <p>Pas de frais cachés, des offres adaptées à tous les budgets et des promotions régulières</p>
+      </div>
+      <div class="reason">
+        <img src="images/car_icon.png" alt="Icon Prix">
+        <h3>Flotte moderne et entretenue</h3>
+        <p>Des véhicules récents, propres et révisés pour garantir confort et sécurité</p>
+      </div>
+      <div class="reason">
+        <img src="images/assistance_icon.png" alt="Icon Prix">
+        <h3>Réservation et assistance 24/7</h3>
+        <p>Réservez en quelques clics et bénéficiez d’une assistance disponible à tout moment</p>
+      </div>
+
+    </div>
+</section>
+
+<!-- Section avis clients -->
+<section id="avis">
+  <h2>Ce que disent nos clients</h2>
+    <div class="avis-container">
+      <div class="avis-card">
+        <img src="images/photo-avis1.webp" alt="Profil avis client 1">
+        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Perspiciatis alias molestiae quibusdam consequatur natus itaque vero sapiente</p>
+        <h3>Lorem, ipsum</h3>
+      </div>
+      <div class="avis-card">
+        <img src="images/photo-avis2.webp" alt="Profil avis client 2">
+        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Perspiciatis alias molestiae quibusdam consequatur natus itaque vero sapiente</p>
+        <h3>Lorem, ipsum</h3>
+      </div>
+      <div class="avis-card">
+        <img src="images/photo-avis3.webp" alt="Profil avis client 3">
+        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Perspiciatis alias molestiae quibusdam consequatur natus itaque vero sapiente</p>
+        <h3>Lorem, ipsum</h3>
+      </div>
+    </div>
+</section>
+
+<!-- Section questions frequentes -->
+  <section id="questions">
+    <h2>Questions fréquentes</h2>
+    <!-- Question1 -->
+    <div class="faq-item">
+        <button class="faq-question">Quels documents dois-je fournir pour louer un véhicule ? <ion-icon name="caret-down-outline" class="faq-icon"></ion-icon></button>
+        <div class="faq-answer">
+          <p>Vous devez présenter une pièce d'identité valide, un permis de conduire en cours de validité et une carte bancaire pour le dépôt de garantie</p>
+        </div>
+    </div>
+    <!-- Question2 -->
+    <div class="faq-item">
+          <button class="faq-question">Puis-je annuler ma réservation gratuitement ? <ion-icon name="caret-down-outline" class="faq-icon"></ion-icon></button>
+          <div class="faq-answer">
+            <p>Oui, vous pouvez annuler sans frais jusqu'à 24h avant le début de la location. Passé ce délai, des frais d'annulation peuvent s'appliquer</p>
+          </div>
+    </div>
+    <!-- Question3 -->
+    <div class="faq-item">
+          <button class="faq-question">L’assurance est-elle incluse dans le prix ? <ion-icon name="caret-down-outline" class="faq-icon"></ion-icon></button>
+          <div class="faq-answer">
+            <p>Oui, toutes nos locations incluent une assurance de base et une assistance 24/7. Des options d’assurance complémentaire sont disponibles pour plus de sérénité</p>
+          </div>
+    </div>
+    <!-- Question4 -->
+    <div class="faq-item">
+          <button class="faq-question">Le carburant est-il inclus ? <ion-icon name="caret-down-outline" class="faq-icon"></ion-icon></button>
+          <div class="faq-answer">
+            <p>Le véhicule est livré avec le réservoir plein. Merci de le restituer avec le même niveau de carburant</p>
+          </div>
+    </div>
+</section>
+
+<!-- Section nos vehicules -->
+<section id="vehicules">
+  <h2>Nos Véhicules</h2>
+  <div class="vehicules-container">
+    
+    <!-- Liste des véhicules à gauche -->
+    <ul class="vehicules-list">
+      <li data-id="0" class="actiive">Mercedes</li>
+      <li data-id="1">BMW</li>
+      <li data-id="2">Audi</li>
+      <li data-id="3">Range Rover</li>
+      <li data-id="4">Volkswagen</li>
+      <li data-id="5">Porsche</li>
+      <li data-id="6">Peugeot</li>
+      <li data-id="7">Tesla</li>
+    </ul>
+
+    <!-- Image au centre -->
+    <div class="vehicule-image">
+      <img id="vehicule-photo" src="modeles/modele1.png" alt="Citadine">
+    </div>
+
+    <!-- Infos à droite -->
+    <div class="vehicule-info">
+      <h3 id="vehicule-nom">Mercedes Classe C</h3>
+      <p><strong>Marque :</strong> <span id="vehicule-marque">Mercedes-Benz</span></p>
+      <p><strong>Modèle :</strong> <span id="vehicule-modele">Classe C</span></p>
+      <p><strong>Année :</strong> <span id="vehicule-annee">2023</span></p>
+      <p><strong>Prix/jour :</strong> <span id="vehicule-prix">120€/jour</span></p>
+    </div>
+
+  </div>
+</section>
+
+<!-- Section comment ca marche -->
+<section id="how-it-works">
+  <h2>Comment ça marche</h2>
+
+  <div class="steps">
+    <div class="step">
+      <div class="icon">
+        <img src="icons/icon_1.png" alt="car icon">
+      </div>
+      <h3>Choisissez votre voiture</h3>
+      <p>Parcourez notre catalogue et trouvez le véhicule qui vous convient</p>
+    </div>
+
+    <div class="step">
+      <div class="icon">
+        <img src="icons/icon_2.png" alt="phone icon">
+      </div>
+      <h3>Contactez-nous</h3>
+      <p>Réservez facilement par téléphone ou via nos réseaux sociaux</p>
+    </div>
+
+    <div class="step">
+      <div class="icon">
+        <img src="icons/icon_3.png" alt="cible icon">
+      </div>
+      <h3>Récupérez votre véhicule</h3>
+      <p>Venez chercher votre voiture et profitez de votre trajet en toute sérénité</p>
+    </div>
+  </div>
+</section>
+
+<!-- Section contact et footer -->
+<section id="contact">
+  <h2>Conatctez-nous</h2>
+  <div class="conatct-container">
+
+    <div class="contact-left">
+      <p class="paragraphe">Une question, une réservation ou simplement besoin d’informations ? Notre équipe est à votre écoute pour vous répondre dans les plus brefs délais. Contactez-nous dès maintenant !</p>
+    <div class="infos">
+      <p class="info"><ion-icon name="call-outline"></ion-icon> 05 50 12 34 56</p>
+      <p class="info"><ion-icon name="location-outline"></ion-icon>Azazga - Tizi Ouzou</p>
+      <p class="info"><ion-icon name="mail-unread-outline"></ion-icon> autorents22@gmail.com</p>
+    </div>
+  </div>
+
+  <div class="contact-right">
+    <img src="modeles//car3-removebg-preview.png" alt="">
+  </div>
+
+</div>
+</section>
+
+<!-- Le footer -->
+<footer>
+
+  <div class="footer-container">
+    <div class="div1">
+        <a href="#hero">Accueil</a>
+        <a href="#about">A propos</a>
+        <a href="#vehicules">Véhicules</a>
+        <a href="#how-it-works">Réservation</a>
+        <a href="#contact">Contact</a>
+    </div>
+    <div class="div2">
+        <a href="">Mentions légales</a>
+        <a href="">Politique de confidentialité</a>
+        <a href="">Conditions générales d’utilisation</a>
+    </div>
+    <div class="div3">
+
+      <a href="https://www.instagram.com/" target="_blank"><ion-icon name="logo-instagram" title="instagram"></ion-icon></a>
+
+      <a href="https://www.facebook.com/" target="_blank"><ion-icon name="logo-facebook" title="facebook"></ion-icon></a>
+     
+      <a href="https://fr.linkedin.com/" target="_blank"><ion-icon name="logo-linkedin" title="linkedin"></ion-icon></a>
+     
+      <a href="https://x.com/" target="_blank"><ion-icon name="logo-twitter" title="twitter"></ion-icon></a>
+      
+    </div>
+    <div class="div4">
+      <p>© 2025 | Tous droits réservés</p>
+    </div>
+  </div>
+
+</footer>
+
+
+    <!-- Ionicons -->
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+
+    <!-- JavaScript File -->
+    <script src="script.js"></script>
+</body>
+</html>
